@@ -1,0 +1,856 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;MuleSoft Agent Fabric Assessment Quiz&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>:root {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--primary: #00a1e0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--primary-dark: #007dae;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--bg: #f4f6f9;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--card-bg: #ffffff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--text: #16325c;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--text-secondary: #546b8d;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--border: #d8dde6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--correct: #4bca81;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--correct-bg: #eaf8f0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--incorrect: #e06d6d;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--incorrect-bg: #fdf2f2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--hint-bg: #f4f6f9;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--shadow: 0 2px 8px rgba(0,0,0,0.06);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--text);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>line-height: 1.6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--card-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid var(--border);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: sticky;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>z-index: 100;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: var(--shadow);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>header h1 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.8rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--text);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.container {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 800px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 30px auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 0 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.quiz-info {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--card-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 25px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: var(--shadow);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-left: 5px solid var(--primary);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.quiz-info p {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 5px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--text-secondary);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question-card {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--card-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 25px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 25px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: var(--shadow);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 1px solid var(--border);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: transform 0.2s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question-header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: baseline;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid var(--border);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding-bottom: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question-number {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--primary);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question-text {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.15rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0 0 20px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.options-list {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>list-style: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.option-item {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 1px solid var(--border);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 14px 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: all 0.2s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: flex-start;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.option-item:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #faffff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-color: var(--primary);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.option-item input[type="radio"] {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 5px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-right: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: scale(1.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex-shrink: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.option-text {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Result States */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question-card.evaluated .option-item {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question-card.evaluated .option-item.correct-choice {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--correct-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-color: var(--correct);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question-card.evaluated .option-item.incorrect-choice {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--incorrect-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-color: var(--incorrect);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.feedback-box {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.95rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-left: 4px solid transparent;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.question-card.evaluated .feedback-box {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.feedback-box.correct {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--correct-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-left-color: var(--correct);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #276a44;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.feedback-box.incorrect {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--incorrect-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-left-color: var(--incorrect);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #9c3a3a;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.hint-toggle {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--primary);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: inline-flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.hint-toggle:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--primary-dark);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-decoration: underline;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.hint-text {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--hint-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 12px 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--text-secondary);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-left: 3px solid var(--border);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.submit-btn {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--primary);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: background-color 0.2s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 12px rgba(0, 161, 224, 0.2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 40px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.submit-btn:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--primary-dark);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#result-screen {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--card-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: var(--shadow);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 2px solid var(--border);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.score-circle {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 130px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 130px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 5px solid var(--primary);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 20px auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 800;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--text);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.score-circle.pass { border-color: var(--correct); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.score-circle.fail { border-color: var(--incorrect); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@media (max-width: 600px) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>header h1 { font-size: 1.4rem; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>.question-card { padding: 15px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>.option-item { padding: 10px 12px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;header&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h1&gt;MuleSoft Agent Fabric Knowledge Assessment&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="quiz-info"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;&lt;strong&gt;Context Source:&lt;/strong&gt; Assessment Answer Key &amp; Feedback Protocol [cite: 2]&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;&lt;strong&gt;Total Items:&lt;/strong&gt; 40 Multiple-Choice Inquiries&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;&lt;strong&gt;Instructions:&lt;/strong&gt; Review each item carefully. You can toggle hints if you get stuck. Submit at the bottom to calculate your operational scorecard.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;form id="quiz-form"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="questions-container"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button type="submit" class="submit-btn"&gt;Submit Assessment and Calculate Score&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/form&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="result-screen"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Assessment Complete!&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="final-score" class="score-circle"&gt;0/40&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3 id="score-message"&gt;&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p id="score-details"&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="window.scrollTo({top: 0, behavior: 'smooth'}); location.reload();" class="submit-btn" style="width:auto; margin:20px auto 0 auto; padding:10px 25px;"&gt;Retake Assessment&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const quizData = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 1,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What are the four core capabilities of MuleSoft Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Build, deploy, monitor, retire", "rationale": "These describe a generic software development lifecycle, not Agent Fabric's specific capability framework. [cite: 7]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Discover, orchestrate, govern, observe", "rationale": "These four pillars define exactly what Agent Fabric does: it discovers agents across clouds, orchestrates their interactions, governs them via rulesets and policies, and observes their activity through Anypoint Monitoring. [cite: 8]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Integrate, automate, scale, secure", "rationale": "These are general Anypoint Platform themes, not the Agent Fabric capability model. [cite: 9]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Register, execute, route, audit", "rationale": "While some of these concepts are present within individual components, they are not the four named core capabilities. [cite: 10]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Look for the four pillars that cover the entire lifecycle of an agent from discovery to visibility. [cite: 8]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 2,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following best describes the primary business problem Agent Fabric solves?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Replacing legacy ESB systems with cloud-native APIs", "rationale": "This describes the value proposition of API-led connectivity and Anypoint Platform broadly, not Agent Fabric specifically. [cite: 13, 14]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Reducing agent sprawl and establishing enterprise-wide AI governance across heterogeneous platforms", "rationale": "Agent sprawl—the uncontrolled proliferation of AI agents across multiple platforms with no centralized visibility or governance—is the core problem Agent Fabric was built to solve. [cite: 15, 16]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Providing a low-code interface for building Salesforce AI agents", "rationale": "Agent Fabric does not build agents; that is the role of Agentforce and similar tools. Agent Fabric manages and governs agents that already exist. [cite: 17, 18]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Automating MuleSoft deployment pipelines", "rationale": "This describes CI/CD tooling, not Agent Fabric's purpose. [cite: 19]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Think about what happens when an enterprise has uncontrolled proliferation of AI agents across multiple departments. [cite: 16]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 3,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following best describes Agent Fabric's value in a multi-cloud enterprise environment?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It replaces Mule applications with AI-native workflows", "rationale": "Agent Fabric complements existing Mule applications; it does not replace them. Mule apps remain the integration backbone. [cite: 25, 26]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It provides a unified layer to discover, orchestrate, govern, and observe agents regardless of which platform created them", "rationale": "This is the core multi-cloud value: a single control plane for agents running on AWS Bedrock, Google Vertex AI, Agentforce, or any other platform. [cite: 27, 28]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It limits agent deployment to Salesforce-approved cloud vendors", "rationale": "Agent Fabric is designed to be platform-agnostic, not restrictive. It supports agents across multiple cloud providers. [cite: 29, 30]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It converts REST APIs into agent-callable tools automatically", "rationale": "While MCP can expose APIs as tools for agents, this is not how Agent Fabric's multi-cloud value is described. [cite: 31, 32]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Consider the benefits of having a single control plane regardless of the underlying cloud platform. [cite: 28]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 4,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following is NOT one of the three key architectural components of Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Broker", "rationale": "The Agent Broker is a real component; it is the orchestration engine that routes agent-to-agent communication. [cite: 35, 36]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Registry", "rationale": "The Agent Registry is a real component; it is the catalog that stores discovered agents. [cite: 37, 38]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Scanners", "rationale": "Agent Scanners are a real component; they automatically discover agents across AWS Bedrock, Google Vertex AI, Azure AI Studio, and Agentforce. [cite: 39, 40]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Canvas", "rationale": "'Agent Canvas' is not an Agent Fabric component. The three key architectural components are Agent Broker, Agent Registry, and Agent Scanners. [cite: 41, 42]", "isCorrect": true }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Three of these find, catalog, and route agents. One option is completely made up. [cite: 42]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 5,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which third-party cloud platforms can Agent Fabric's Agent Scanners automatically discover and catalog agents from? (Select the most complete and correct option)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "AWS Bedrock, IBM Watson, Azure AI Studio, Salesforce Agentforce", "rationale": "IBM Watson is not listed as a supported platform for Agent Scanners. [cite: 49]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "AWS Bedrock, Google Vertex AI, Azure AI Studio (OpenAI), Salesforce Agentforce", "rationale": "Agent Scanners support all four of these platforms out of the box for automatic discovery and cataloging. [cite: 45, 46, 47, 50]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Salesforce Agentforce only", "rationale": "Agent Fabric is platform-agnostic and discovers agents from AWS, Google, and Azure in addition to Salesforce. [cite: 72]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Google Vertex AI and AWS Bedrock only", "rationale": "This misses Azure AI Studio and Salesforce Agentforce, which are also fully supported. [cite: 44]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "The scanners natively support four major ecosystems, including Amazon, Google, Microsoft, and Salesforce. [cite: 43]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 6,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What is the role of the Agent Registry in Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It executes agent tasks on behalf of the orchestrator", "rationale": "Task execution and routing is the role of the Agent Broker, not the Registry. [cite: 55, 56]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It stores and catalogs discovered agents across platforms", "rationale": "The Agent Registry is the central catalog where agents discovered by Agent Scanners (or manually registered) are stored, making them available for orchestration and governance. [cite: 57, 58]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It enforces governance policies on agent communications", "rationale": "Policy enforcement is handled by Flex Gateway and API Governance, not the Registry. [cite: 59, 60]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It manages Flex Gateway routing rules", "rationale": "Flex Gateway manages its own routing rules; the Registry is focused on agent metadata and cataloging. [cite: 61, 62]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Think of this component as the central inventory or library book catalog for your enterprise agents. [cite: 58]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 7,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which statement about MuleSoft Agent Fabric and Agentforce is most accurate?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Fabric replaces Agentforce for enterprise deployments", "rationale": "These products are complementary, not competitive. Agentforce remains the tool for building and running Salesforce AI agents. [cite: 65, 66]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agentforce and Agent Fabric are competing products that serve the same purpose", "rationale": "They serve distinctly different purposes: Agentforce is for creating agents; Agent Fabric is for governing them across platforms. [cite: 67, 68]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agentforce creates agents; Agent Fabric manages and governs them at enterprise scale across any platform", "rationale": "This is the canonical positioning: Agentforce is the agent builder; Agent Fabric is the enterprise-wide agent management and governance layer. [cite: 69, 70]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Fabric is only compatible with Agentforce agents", "rationale": "Agent Fabric is platform-agnostic and works with agents from AWS Bedrock, Google Vertex AI, Azure AI Studio, and others. [cite: 71, 72]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "One is an 'agent builder' for Salesforce, while the other is a 'cross-platform manager/governor'. [cite: 70]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 8,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "An enterprise has AI agents running on AWS Bedrock, Google Vertex AI, and Salesforce. They are struggling with visibility and governance across all three. Which Agent Fabric capability directly addresses this problem?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Graph deterministic orchestration", "rationale": "Agent Graph handles the sequencing of agent workflows, not the discovery and visibility of agents across clouds. [cite: 76]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Scanners for multi-cloud discovery and cataloging", "rationale": "Agent Scanners are specifically designed to find and catalog agents across multiple cloud platforms, directly solving the visibility problem described. [cite: 77, 78]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Flex Gateway A2A policy enforcement", "rationale": "Flex Gateway enforces policies on agent communications, but it doesn't solve the underlying discovery and cataloging challenge. [cite: 79, 81]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "GoDaddy ANS cryptographic registration", "rationale": "ANS addresses agent identity verification, not multi-platform discovery and visibility. [cite: 82]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "You need to find and list out agents across multiple environments to get visibility. Which component 'looks' for them? [cite: 78]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 9,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What does 'A2A' stand for in the context of Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Application-to-Application", "rationale": "While A2A is sometimes used in integration contexts to mean application-to-application, in the Agent Fabric context it specifically means Agent2Agent. [cite: 87]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent2Agent", "rationale": "A2A stands for Agent2Agent, referring to the open protocol standard that enables direct communication between AI agents. [cite: 88, 89, 90]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Authorize-to-Authenticate", "rationale": "This is not a real protocol acronym in this context. [cite: 91]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API-to-API", "rationale": "Agent Fabric uses the term A2A specifically for agent-to-agent communication, distinct from general API interactions. [cite: 92]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "It reflects direct machine-to-machine interactions specifically between autonomous AI models. [cite: 90]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 10,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "The A2A Protocol is best described as:",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A proprietary MuleSoft standard for agent communication", "rationale": "A2A is an open standard, not proprietary to MuleSoft. MuleSoft implements and supports it via the A2A Connector. [cite: 95, 96]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "An open standard that enables inter-agent communication between LLM agents and other applications", "rationale": "A2A is an open protocol specifically designed for agent-to-agent and agent-to-application communication in multi-agent systems. [cite: 97, 98]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A Salesforce-specific protocol for Agentforce integrations", "rationale": "A2A is not Salesforce-specific; it is an open standard applicable across any agent platform. [cite: 99, 100]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A REST-based API standard for microservices", "rationale": "A2A is designed specifically for agentic communication patterns, not generic microservice REST communication. [cite: 101, 102]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Look for the answer that notes it is a non-proprietary, open standard tailored for multi-agent ecosystems. [cite: 98]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 11,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What is the role of the Agent Broker within Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It scans third-party platforms for undiscovered agents", "rationale": "That is the function of Agent Scanners, not the Agent Broker. [cite: 105, 106]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It provides the UI dashboard for monitoring agent health", "rationale": "Observability is handled by Anypoint Monitoring; the Broker is focused on routing and orchestration. [cite: 107, 110]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It is the orchestration engine that routes and coordinates agent-to-agent communication", "rationale": "The Agent Broker sits at the center of agent interactions, routing requests between agents and enabling coordinated multi-agent workflows. [cite: 111, 112]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "It enforces API governance rulesets across agentic assets", "rationale": "Governance ruleset enforcement is the role of API Governance, not the Agent Broker. [cite: 113, 114]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "This component acts as the central traffic cop or message router between interacting agents. [cite: 112]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 12,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which MuleSoft connector implements the A2A Protocol?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "MCP Connector", "rationale": "The MCP Connector implements the Model Context Protocol for exposing tools and data to agents, not the A2A Protocol. [cite: 117]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "HTTP Connector", "rationale": "The HTTP Connector is a general-purpose connector for HTTP communication and has no A2A protocol-specific functionality. [cite: 118]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A2A Connector", "rationale": "MuleSoft provides a dedicated A2A Connector that implements the Agent2Agent protocol for use in Mule applications. [cite: 119]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Anypoint MQ Connector", "rationale": "Anypoint MQ is an asynchronous messaging service; it is unrelated to the A2A agent communication protocol. [cite: 120, 121]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "The connector matches the exact name of the protocol it supports. [cite: 119]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 13,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What is 'Agent Graph' in the context of Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A visual dashboard for monitoring agent metrics", "rationale": "Dashboards and observability are provided by Anypoint Monitoring, not Agent Graph. [cite: 124, 125]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A feature enabling deterministic orchestration of multi-agent workflows, powered by a Python-based engine", "rationale": "Agent Graph allows customers to define structured, repeatable multi-agent workflows where the sequence of agent calls is deterministic and controlled—not left to LLM inference. [cite: 126, 127]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A governance ruleset applied to agent communication", "rationale": "Governance rulesets are an API Governance concept, not Agent Graph. [cite: 128, 129]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A catalog view of all registered agents in the registry", "rationale": "The Agent Registry provides the catalog; Agent Graph is about workflow execution and orchestration. [cite: 130, 131]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "It brings predictability and strict sequencing to multi-agent steps using Python under the hood. [cite: 123, 126]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 14,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following is the most accurate description of the 'deterministic' characteristic of Agent Graph orchestration?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agents make independent decisions about which other agents to call, improving adaptability", "rationale": "This describes non-deterministic, LLM-driven orchestration—the opposite of what Agent Graph provides. [cite: 136, 137]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "The sequence and routing of agent-to-agent calls is predefined and repeatable, not left to LLM inference", "rationale": "Deterministic means the workflow is explicitly defined: Agent A always calls Agent B, which always calls Agent C, in a controlled, auditable sequence. [cite: 139, 140]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Graph uses machine learning to optimize task routing over time", "rationale": "Agent Graph does not use ML for routing optimization. Its value is the predictability and repeatability of a pre-defined execution path. [cite: 141, 142]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Deterministic means Agent Graph can only run one agent at a time to avoid conflicts", "rationale": "Deterministic refers to the predictability of the flow, not a limitation on concurrency. [cite: 143, 144]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Think about what 'deterministic' means in computer science: input X along path Y always produces output Z without randomness. [cite: 140]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 15,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "A customer wants to build a workflow where Agent A calls Agent B for data enrichment, which then calls Agent C for decisioning—and the sequence must be deterministic and repeatable. Which Agent Fabric feature is best suited for this use case?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Scanners", "rationale": "Agent Scanners discover and catalog agents; they don't manage the execution flow between them. [cite: 147]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Graph with deterministic orchestration", "rationale": "This scenario describes exactly the use case Agent Graph was designed for: a defined, repeatable multi-agent workflow where the sequence is controlled and predictable. [cite: 148, 150]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Anypoint Monitoring dashboards", "rationale": "Anypoint Monitoring observes agent activity; it doesn't orchestrate it. [cite: 151]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance rulesets", "rationale": "API Governance enforces compliance standards on agent assets; it doesn't define or execute orchestration flows. [cite: 152, 153]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "When you need to draw out a hardcoded step-by-step sequence of multi-agent interactions, you map out a... [cite: 150]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 16,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following factors influence Agent Broker sizing? (Select the choice that contains all correct factors)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Number of Salesforce licenses and agent cloud platform types", "rationale": "Salesforce license counts and the underlying source cloud platform (AWS vs. Google) do not directly drive core broker sizing. [cite: 162, 164]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Expected agent traffic volume, number of registered agents, and concurrency requirements", "rationale": "Agent Broker sizing is driven directly by the traffic volume, the scale of the registry it coordinates, and simultaneous concurrent interactions. [cite: 155, 156, 157, 158, 159, 161]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "The version of Python running on the customer's local developer machine", "rationale": "Local developer configurations do not influence core backend infrastructure sizing.", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "The number of SOAP endpoints deployed in legacy Mule domains", "rationale": "SOAP endpoints are unrelated to modern agent-to-agent broker infrastructure sizing. [cite: 235, 236]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Sizing is all about scale: how much traffic, how many agents to map, and how many simultaneous requests occur. [cite: 155, 157, 159]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 17,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What is the Model Context Protocol (MCP)?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A Salesforce proprietary standard for connecting LLMs to CRM data", "rationale": "MCP is an open protocol, not proprietary to Salesforce, and it is not limited to CRM data. [cite: 171, 172]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "An open protocol that enables AI models and agents to access context from tools, systems, and data sources in a standardized way", "rationale": "MCP standardizes how AI agents connect to and retrieve context from external tools and systems, eliminating the need for custom point-to-point integrations. [cite: 173, 174]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A MuleSoft connector for managing Mule application deployments", "rationale": "MCP is a protocol standard, not a deployment management tool. MuleSoft implements support via its MCP Connector and Flex Gateway. [cite: 175, 176, 177]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A governance framework for API lifecycle management", "rationale": "API lifecycle governance is the role of API Governance. MCP is a communication/context protocol for AI agents. [cite: 178, 179]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "It focuses on providing 'context' and 'tools' to AI models uniformly. [cite: 174]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 18,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which MuleSoft component provides MCP protocol support for securing agent communications?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Anypoint Monitoring", "rationale": "Anypoint Monitoring provides observability and performance data; it does not handle protocol security. [cite: 182]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "CloudHub 2.0", "rationale": "CloudHub 2.0 is a deployment runtime for Mule applications; MCP security is not a native CloudHub platform infrastructure function. [cite: 183, 184]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Flex Gateway", "rationale": "Flex Gateway provides dedicated MCP (and A2A) protocol support, including security policies that govern agent-to-agent communication. [cite: 185, 186]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance", "rationale": "API Governance enforces conformance rulesets and compliance standards; it does not provide runtime protocol security for live MCP traffic. [cite: 187, 188]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "What is the primary ultra-fast API gateway proxy in the Anypoint platform that enforces runtime security filters? [cite: 186]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 19,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What is the MCP Connector used for in a MuleSoft deployment?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Monitoring API traffic and generating alerts", "rationale": "Monitoring and alerting are handled by Anypoint Monitoring, not the MCP Connector. [cite: 191, 192]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Building MCP servers within Mule applications to expose tools and resources to AI agents", "rationale": "The MCP Connector enables developers to build MCP-compliant servers inside Mule applications, allowing AI agents to access those tools and data resources through a standardized interface. [cite: 193, 195, 198]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Registering agents in the Agent Registry", "rationale": "Agent registration is performed by Agent Scanners or manual registration, not the MCP Connector. [cite: 199, 200]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Applying governance rulesets to LLM assets", "rationale": "Governance ruleset application is an API Governance function. [cite: 201]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Connectors allow Mule apps to act as endpoints. In this case, it hosts a server that lets an agent see tools. [cite: 193]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 20,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "MCP Bridge via Omni Gateway is associated with which advanced MCP pattern?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Broker sizing configurations", "rationale": "MCP Bridge and Omni Gateway are not related to Broker infrastructure sizing considerations. [cite: 204]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Enterprise MCP strategy with ABAC (Attribute-Based Access Control) and security patterns", "rationale": "MCP Bridge via Omni Gateway is an advanced enterprise MCP pattern that incorporates fine-grained access control (ABAC) and layered security for MCP traffic at scale. [cite: 205, 206]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Deterministic agent graph execution sequences", "rationale": "Deterministic execution is an Agent Graph concept, not an MCP Bridge pattern. [cite: 207]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "GoDaddy ANS cryptographic identity verification", "rationale": "ANS integration is a separate identity verification capability, not an MCP Bridge pattern. [cite: 208]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Think about advanced corporate access methods based on properties/attributes (ABAC). [cite: 206]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 21,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "A customer wants their AI agents to access company data and tools through a standardized interface rather than custom point-to-point integrations. Which protocol is most relevant to their need?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A2A Protocol", "rationale": "A2A enables agent-to-agent communication (one agent calling another), not agent-to-tool or agent-to-data-source access. [cite: 212]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "REST/HTTP", "rationale": "REST/HTTP could technically be used, but it requires custom point-to-point integrations—exactly what the customer wants to avoid. [cite: 213]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Model Context Protocol (MCP)", "rationale": "MCP is purpose-built to give AI agents standardized, consistent access to tools, systems, and data sources without requiring bespoke integrations for each one. [cite: 215, 216]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "GraphQL", "rationale": "GraphQL is a query language for APIs, not an agent-context protocol. It doesn't address the standardized agent-to-tool access use case. [cite: 217, 218]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "This protocol addresses the specific need to standardize context sharing between models and systems. [cite: 216]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 22,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following asset types does API Governance support as part of its Agent Fabric integration? (Select all that apply / most accurate group)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Broker, MCP, A2A, and LLM assets", "rationale": "API Governance supports exactly these four new agentic asset types, allowing governance rulesets to apply to all aspects of the Agent Fabric framework. [cite: 226, 227, 228, 232, 233]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "SOAP, REST, and OData assets only", "rationale": "These are traditional asset formats and do not represent the new agentic extensions introduced for Agent Fabric. [cite: 235, 236]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Broker and LLM assets only", "rationale": "This list is incomplete because MCP and A2A assets are also fully supported. [cite: 226]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Salesforce-hosted objects only", "rationale": "API Governance operates at the Anypoint platform layer and applies rulesets broadly to the four agentic asset files.", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "The governance extension covers the broker, the tool protocol, the inter-agent protocol, and the model itself. [cite: 250]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 23,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which types of agentic assets does API Governance now support? (Alternative phrasing check)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "HTTP assets and JSON schemas", "rationale": "Generic HTTP assets are not classified as a new agentic asset type for Agent Fabric governance purposes. [cite: 249]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Broker assets, MCP assets, A2A assets, and LLM assets", "rationale": "The four definitive new agentic asset types managed under the Agent Fabric governance model are Broker, MCP, A2A, and LLM. [cite: 239, 250]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Apex classes and Salesforce flows", "rationale": "These are native Salesforce development constructs, not Anypoint API Governance asset types.", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Python runtimes and monitoring logs", "rationale": "These are execution engines and outputs, not governance design assets.", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "It covers the same four core agentic configurations as established in the product framework. [cite: 250]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 24,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "How does API Governance help customers manage AI agent compliance?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "By replacing Flex Gateway policies with native governance controls", "rationale": "API Governance and Flex Gateway serve complementary but distinct roles. Governance defines conformance standards; Flex Gateway enforces runtime security policies. [cite: 253, 254]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "By enforcing conformance standards and monitoring compliance using dedicated rulesets for agentic assets", "rationale": "API Governance provides dedicated rulesets for broker, MCP, A2A, and LLM assets, enabling teams to define and enforce compliance standards across their AI agent ecosystem. [cite: 256, 257]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "By automatically scanning and registering agents across cloud platforms", "rationale": "Automated discovery and registration are performed by Agent Scanners and the Agent Registry, not API Governance. [cite: 258, 259]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "By providing a visual dashboard for live agent monitoring", "rationale": "Live monitoring dashboards are provided by Anypoint Monitoring, not API Governance. [cite: 260, 261]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Governance is about setting up strict criteria rulesets to verify compliance before and during production. [cite: 257]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 25,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which Anypoint Platform tool is used to observe agent activity and performance?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance", "rationale": "API Governance focuses on conformance and compliance standards, not real-time performance observation. [cite: 267]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Anypoint Monitoring and Integration Intelligence", "rationale": "Anypoint Monitoring (along with Integration Intelligence) provides the observability layer for Agent Fabric, allowing teams to monitor agent activity, performance, and health. [cite: 268, 270]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Flex Gateway policy enforcement", "rationale": "Flex Gateway enforces security policies on agent traffic; it is not a standalone observability or reporting tool. [cite: 271, 272]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Registry dashboards", "rationale": "The Agent Registry is a catalog of agents, not a monitoring or operational observability tool. [cite: 273]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "This tool is the centralized dashboard component for logs, metrics, and intelligence visualization in Anypoint. [cite: 270]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 26,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "A platform team wants to ensure all AI agents in their ecosystem comply with enterprise security and communication standards before going to production. Which Agent Fabric capability is most directly applicable?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Scanners discovery", "rationale": "Agent Scanners identify and catalog agents; they don't assess or enforce compliance standards. [cite: 277]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Graph orchestration", "rationale": "Agent Graph defines workflow execution sequences; it doesn't enforce pre-production compliance standards. [cite: 278]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance with agentic asset rulesets", "rationale": "API Governance with dedicated agentic rulesets is exactly how teams enforce conformance and compliance standards on broker, MCP, A2A, and LLM assets before they reach production. [cite: 279, 280]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "GoDaddy ANS registration", "rationale": "ANS provides cryptographic identity verification for agents, which is a runtime security mechanism but not the same as design compliance rulesets. [cite: 281]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Look for the component designed to validate that design patterns fit strict structural requirements prior to release. [cite: 280]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 27,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "True or False: Anypoint Monitoring can be used to observe the activity of AI agents managed by Agent Fabric.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "True", "rationale": "Anypoint Monitoring and Integration Intelligence are the designated observability tools for Agent Fabric deployments, fully extended to support agent visibility. [cite: 283, 284, 285]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "False", "rationale": "This is incorrect. Anypoint Monitoring has been explicitly extended to track agentic assets alongside traditional integrations. [cite: 285]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Review the core capabilities framework: Discover, Orchestrate, Govern, Observe. [cite: 6]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 28,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which MuleSoft component provides dedicated policies for securing A2A and MCP agent-to-agent communication?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Manager", "rationale": "API Manager is used to configure and manage APIs and policies broadly, but Flex Gateway is the actual runtime engine that executes those policies. [cite: 291]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Flex Gateway", "rationale": "Flex Gateway provides the dedicated policy enforcement layer for A2A and MCP protocol traffic, with purpose-built security policies for agent-to-agent communication. [cite: 292]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Anypoint Monitoring", "rationale": "Anypoint Monitoring provides observability, not runtime policy execution or blocking capabilities. [cite: 293]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "CloudHub 2.0", "rationale": "CloudHub 2.0 is a deployment platform worker tier, not a protocol-aware policy enforcement gateway layer. [cite: 294]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Identify the lightweight gateway that sits directly in the data path to inspect and block unauthorized protocol packets. [cite: 292]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 29,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What is the purpose of the GoDaddy ANS integration with MuleSoft Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "To provide DNS routing for multi-cloud agent deployments", "rationale": "GoDaddy is globally known for DNS, but ANS in the Agent Fabric context stands for Agent Name Service and handles cryptographic identity, not network domain mapping. [cite: 297, 298]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "To enable cryptographic verification of agent identities via API Manager, establishing verified delegated agent identities", "rationale": "The GoDaddy ANS (Agent Name Service) integration allows agents to possess cryptographically verified identities, establishing explicit trust paths in multi-agent systems. [cite: 299, 300]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "To scan and catalog GoDaddy-hosted agents", "rationale": "ANS is an identity service, not a scanning/cataloging connector. Agent Scanners handle discovery. [cite: 301, 302]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "To provide SSL certificate management for Flex Gateway instances", "rationale": "While related to security primitives, ANS specifically resolves agent identity validation, not gateway load balancer certificates. [cite: 303, 304]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "ANS stands for Agent Name Service. Think about proving 'who' an agent is using unforgeable keys. [cite: 295, 300]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 30,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What is 'Delegated Agent Identity' in the context of Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Assigning human user credentials to AI agents for system access", "rationale": "Using human credentials for agents is an anti-pattern and a significant security risk. Delegated Agent Identity creates a distinct, machine-level identity for each agent. [cite: 307, 308, 309]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A pattern where a verified, cryptographically-signed identity is assigned to an agent so its communications can be authenticated", "rationale": "Delegated Agent Identity ensures that each agent in the system has a verifiable, cryptographic identity—enabling other agents and downstream systems to authenticate it before processing requests. [cite: 310, 311]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Delegating agent management responsibilities to a third-party vendor", "rationale": "This is a literal misinterpretation of the word 'delegated'. Delegation here refers to token/identity assignment on behalf of the agent machine. [cite: 312, 313]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A role-based access control model for human Anypoint Platform users", "rationale": "RBAC applies to human administrators on Anypoint. Delegated Agent Identity is specifically for machine-to-machine trust for AI agents. [cite: 318, 319]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "It ensures that an agent carries its own verifiable, cryptographic passport when talking to other nodes. [cite: 311]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 31,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following security capabilities does Flex Gateway provide for Agent Fabric deployments? (Select the choice that summarizes its protocol roles)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent scanning for third-party cloud environments", "rationale": "Agent Scanning is performed exclusively by Agent Scanners, not the gateway proxy. [cite: 328]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "MCP protocol support, A2A protocol support, and dedicated security policies for agent-to-agent communication", "rationale": "Flex Gateway is fully protocol-aware for both MCP and A2A, acting as the intercept point where specialized agentic security policies are evaluated. [cite: 322, 324, 325, 326, 327]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Governance ruleset generation and design scanning", "rationale": "Design conformance checks are handled out-of-band by API Governance, not inside the real-time gateway data stream. [cite: 329]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Automatic translation of SOAP envelopes into JSON inputs", "rationale": "SOAP translations are handled via integration mapping components, not Agent Fabric gateway features. [cite: 235]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Flex Gateway handles traffic for both major protocol specifications along with custom firewall policies. [cite: 322, 325]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 32,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "A customer is concerned about an unauthorized agent impersonating a trusted agent in their multi-agent system. Which Agent Fabric feature best addresses this risk?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Scanners", "rationale": "Agent Scanners discover and catalog agents; they don't verify or authenticate agent identities during active runtime communication. [cite: 334, 335]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Graph deterministic orchestration", "rationale": "Agent Graph controls workflow sequencing; it doesn't validate agent credentials or prevent identity spoofing. [cite: 336]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "GoDaddy ANS cryptographic identity verification", "rationale": "ANS provides cryptographically verified agent identities, making it mathematically impossible for an unauthorized agent to successfully fake its signature or impersonate a registered, trusted agent. [cite: 337, 338, 339]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance conformance rulesets", "rationale": "API Governance ensures agents conform to structure standards; it doesn't authenticate agent cryptographic signatures at runtime. [cite: 340, 341]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Think about which component assigns verified signatures using an 'Agent Name Service'. [cite: 333, 338]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 33,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following correctly describes Flex Gateway's role in securing agent-to-agent communication in an Agent Fabric deployment?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Flex Gateway replaces the Agent Broker for all routing decisions", "rationale": "Flex Gateway and the Agent Broker have separate roles. The Broker handles orchestration and routing logic; Flex Gateway enforces security policies on the resulting traffic. [cite: 347, 348, 349]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Flex Gateway provides dedicated MCP and A2A protocol support with security policies applied to agent traffic", "rationale": "This is the precise description of Flex Gateway's role in Agent Fabric: protocol-aware security policy enforcement for active agent channels. [cite: 350, 351]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Flex Gateway scans third-party clouds to discover unregistered agents", "rationale": "Discovery is performed by Agent Scanners, not the gateway proxy layer. [cite: 352]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Flex Gateway manages the Agent Registry and enforces agent lifecycle policies", "rationale": "The Agent Registry is a separate component. Flex Gateway focuses strictly on runtime communication security, not asset cataloging or life-cycle management. [cite: 353, 354]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "The gateway focuses entirely on in-line traffic protection and protocol processing. [cite: 351]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 34,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following is the most accurate description of how Agent Fabric fits within the broader Anypoint Platform?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Fabric replaces API Management for agentic workloads", "rationale": "Agent Fabric extends and complements API Management capabilities; it does not deprecate or replace them. [cite: 358, 359]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Fabric is a standalone product with no integration into Anypoint Platform", "rationale": "Agent Fabric is deeply integrated with Anypoint Platform, directly leveraging Flex Gateway, API Governance, and Anypoint Monitoring. [cite: 360, 361]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Fabric extends Anypoint Platform capabilities—including API Governance, Anypoint Monitoring, and Flex Gateway—to manage enterprise AI agent ecosystems", "rationale": "Agent Fabric is best understood as an extension layer on top of Anypoint Platform that applies existing platform tools to the new paradigm of AI agent management. [cite: 362, 363]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Fabric is a Trailhead Academy course for learning about AI agents", "rationale": "Trailhead is an educational portal. Agent Fabric is an actual live software product architecture. [cite: 364, 365]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "It builds on top of your existing investments in Flex Gateway, Monitoring, and Governance. [cite: 362]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 35,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "An enterprise architect is evaluating whether to use Agent Fabric or Agentforce for their AI strategy. Which statement best reflects the correct positioning?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "They should choose one or the other—the products serve the same purpose", "rationale": "These are complementary, not competing products. A mature AI strategy would typically use both together. [cite: 370, 371]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agentforce is best for building and deploying agents within Salesforce; Agent Fabric is for governing and orchestrating agents across Salesforce and non-Salesforce platforms", "rationale": "This is the canonical positioning distinction: Agentforce = build agents inside Salesforce; Agent Fabric = manage/govern agents at enterprise scale across any hybrid cloud provider. [cite: 372, 376, 377, 378]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Fabric is only relevant if the customer does not use Salesforce systems", "rationale": "Agent Fabric is highly relevant for Salesforce environments, since it can govern and orchestrate Agentforce agents right alongside agents from other platforms. [cite: 379, 380]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agentforce includes all Agent Fabric capabilities natively out-of-the-box", "rationale": "Agentforce does not provide multi-cloud agent discovery scanners, cross-platform governance rulesets, or third-party Agent Broker capabilities. [cite: 381, 382]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Remember: Builder vs. Governor/Manager across the whole multi-cloud matrix. [cite: 377]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 36,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "What is 'agent sprawl,' and why is it a problem Agent Fabric is designed to solve?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "When agents become too large and resource-intensive for a single cloud environment", "rationale": "This describes a physical scale or resource optimization issue, not the architectural definition of agent sprawl. [cite: 385, 386]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "The uncontrolled proliferation of AI agents across an enterprise with no centralized visibility, governance, or management", "rationale": "Agent sprawl is the core problem: various lines of business are deploying diverse AI agents across multiple disconnected platforms rapidly, creating invisible, ungoverned AI silhouettes. [cite: 387, 388]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "When agents fail to communicate with each other due to protocol mismatches", "rationale": "Protocol mismatches are an interoperability problem; agent sprawl is fundamentally a governance and blind-spot visibility problem. [cite: 389, 390]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "The duplication of agent orchestration logic across multiple Mule applications", "rationale": "This describes a code redundancy issue, not an enterprise compliance visibility challenge. [cite: 391, 392]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "It mirrors old industry problems like 'API sprawl' or 'VM sprawl' where things get spun up everywhere without centralized tracking. [cite: 388]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 37,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following describes the best-fit use case for Agent Fabric?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A company building its first single Salesforce AI agent using Agentforce Studio", "rationale": "A company starting with a single internal Salesforce agent doesn't need cross-platform governance. That is an isolated Agentforce build use case. [cite: 395, 396]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A company with AI agents across AWS Bedrock, Google Vertex, and Agentforce that needs centralized governance, orchestration, and observability", "rationale": "This is the ideal Agent Fabric scenario: a multi-platform, multi-agent enterprise environment where unified control, visibility, and compliance tracking are essential. [cite: 397, 398]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A company looking to replace its existing ESB with standard API-led connectivity", "rationale": "This describes traditional Anypoint integration strategy, unrelated to AI agents specifically. [cite: 399, 400]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "A company seeking to automate CI/CD pipelines for core Mule runtime applications", "rationale": "This is a DevOps lifecycle concern, not an AI agent orchestration pattern. [cite: 401, 402]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Look for the answer that describes a complex, multi-vendor, heterogeneous AI environment. [cite: 398]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 38,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following is a correct statement about the relationship between Agent Fabric and API Governance?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance was deprecated when Agent Fabric launched", "rationale": "API Governance was not deprecated; it was enhanced and extended to support Agent Fabric architectures. [cite: 408, 409]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance was extended to support agentic asset types (broker, MCP, A2A, LLM) as part of Agent Fabric's governance layer", "rationale": "API Governance added explicit support for evaluating the four core agentic asset models, forming the core compliance engine of Agent Fabric. [cite: 410, 411]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance only supports traditional REST and SOAP APIs, not agentic assets", "rationale": "This was true historically, but API Governance has since been upgraded to handle agentic asset configurations. [cite: 412, 413]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "API Governance replaces the Agent Registry for managing agent metadata", "rationale": "The Agent Registry handles agent cataloging; API Governance handles compliance checking. They are separate, cooperating modules. [cite: 414, 415]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "One module was updated with new rulesets specifically to analyze the new configurations. [cite: 410]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 39,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "A customer asks: 'We already use Anypoint Monitoring—can we use it to observe our AI agents?' What is the correct answer?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "No—agent observability requires a separate, premium Agent Fabric monitoring license", "rationale": "Observability is natively delivered through the same Anypoint Monitoring interface without requiring separate parallel dashboards. [cite: 419, 420]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "No—Anypoint Monitoring only supports traditional integration flows, not AI agents", "rationale": "Anypoint Monitoring has been upgraded and expanded to handle tracking for Agent Fabric payloads and calls. [cite: 421, 422]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Yes—Anypoint Monitoring and Integration Intelligence can be used to observe agent activity within an Agent Fabric deployment", "rationale": "Customers who already use Anypoint Monitoring can directly leverage it to observe, debug, and monitor their AI agents inside an Agent Fabric fabric deployment. [cite: 423, 424]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Yes, but only for agents running on Salesforce Agentforce instances", "rationale": "It is not vendor-locked; it can track performance metrics for multi-cloud agents (AWS, Google, etc.) managed by Agent Fabric. [cite: 425, 426]", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Think about whether MuleSoft reuses its flagship observability tools or forces you to buy something brand new. [cite: 424]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"questionNumber": 40,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"question": "Which of the following summaries best captures the three-part rubric explaining the relationship between Agent Fabric and Agentforce?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"answerOptions": [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agentforce handles local testing; Agent Fabric handles cloud hosting; and they combine to eliminate standard REST APIs entirely.", "rationale": "This is inaccurate. They do not eliminate REST APIs, and hosting isn't divided this way.", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "1. Agentforce builds/runs agents inside Salesforce. 2. Agent Fabric acts as the cross-platform enterprise manager/governor (AWS, Google, etc.). 3. A real enterprise uses Agentforce for CRM customer service agents, alongside AWS/Google agents for fraud detection, all brought into a single control plane by Agent Fabric.", "rationale": "This covers all elements of the grading rubric perfectly: defining Agentforce as the builder, Agent Fabric as the multi-cloud controller plane, and illustrating it with the multi-vendor financial services scenario. [cite: 432, 433, 435, 437]", "isCorrect": true },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "Agent Fabric is a software component loaded into Agentforce to let it scan internal databases, making Agent Fabric secondary to Salesforce apps.", "rationale": "Agent Fabric is an enterprise-wide plane hosted on Anypoint Platform, not an add-on plugin inside Agentforce. [cite: 433, 437]", "isCorrect": false },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{ "text": "They represent competing architectures where Agentforce targets low-code users and Agent Fabric targets hard-coded Python engineers.", "rationale": "They are complementary design systems, not adversarial paths targeting separate developer crowds.", "isCorrect": false }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"hint": "Look for the complete summary outlining: 1. Agentforce role, 2. Agent Fabric role, and 3. The unified customer service/fraud analysis enterprise scenario. [cite: 429, 432, 433, 435]"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1">];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const container = document.getElementById('questions-container');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Generate Quiz Cards layout dynamically</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>quizData.forEach((q) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const card = document.createElement('div');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>card.className = 'question-card';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>card.id = `q-card-${q.questionNumber}`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>let optionsHtml = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>q.answerOptions.forEach((option, idx) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>optionsHtml += `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;label class="option-item" for="q-${q.questionNumber}-o-${idx}"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;input type="radio" name="question-${q.questionNumber}" id="q-${q.questionNumber}-o-${idx}" value="${idx}" required&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span class="option-text"&gt;${escapeHtml(option.text)}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>card.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="question-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span class="question-number"&gt;Question ${q.questionNumber} of 40&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p class="question-text"&gt;${escapeHtml(q.question)}&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;button type="button" class="hint-toggle" onclick="toggleHint(${q.questionNumber})"&gt;💡 View Hint&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div id="hint-${q.questionNumber}" class="hint-text"&gt;${escapeHtml(q.hint)}&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="options-list"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>${optionsHtml}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div id="feedback-${q.questionNumber}" class="feedback-box"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.appendChild(card);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function escapeHtml(text) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>return text.replace(/&amp;/g, "&amp;amp;").replace(/&lt;/g, "&amp;lt;").replace(/&gt;/g, "&amp;gt;");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>window.toggleHint = function(qNum) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const hintDiv = document.getElementById(`hint-${qNum}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if(hintDiv.style.display === 'block') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>hintDiv.style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>hintDiv.style.display = 'block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Form Submission Execution Rules logic</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>document.getElementById('quiz-form').addEventListener('submit', function(e) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>e.preventDefault();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>let score = 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>quizData.forEach((q) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const selectedCard = document.getElementById(`q-card-${q.questionNumber}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const feedbackBox = document.getElementById(`feedback-${q.questionNumber}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const checkedRadio = document.querySelector(`input[name="question-${q.questionNumber}"]:checked`);</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>selectedCard.classList.add('evaluated');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (checkedRadio) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const selectedIdx = parseInt(checkedRadio.value);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const chosenOption = q.answerOptions[selectedIdx];</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>// Style structural adjustments based on selected index correctness evaluation</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const labels = selectedCard.querySelectorAll('.option-item');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>labels[selectedIdx].classList.add(chosenOption.isCorrect ? 'correct-choice' : 'incorrect-choice');</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>// Ensure full fallback visible path mapping for correct configuration highlight</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>if(!chosenOption.isCorrect) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>q.answerOptions.forEach((opt, idx) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>if(opt.isCorrect) labels[idx].classList.add('correct-choice');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>if (chosenOption.isCorrect) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>score++;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>feedbackBox.className = "feedback-box correct";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>feedbackBox.innerHTML = `&lt;strong&gt;Correct!&lt;/strong&gt; ${chosenOption.rationale}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>feedbackBox.className = "feedback-box incorrect";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>feedbackBox.innerHTML = `&lt;strong&gt;Incorrect.&lt;/strong&gt; ${chosenOption.rationale}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Handle Final Results Score Metrics Screen render rules</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('quiz-form').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const resultScreen = document.getElementById('result-screen');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const scoreCircle = document.getElementById('final-score');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const messageText = document.getElementById('score-message');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const percentage = Math.round((score / 40) * 100);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scoreCircle.innerText = `${score}/40`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>resultScreen.style.display = 'block';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (percentage &gt;= 70) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scoreCircle.className = "score-circle pass";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>messageText.innerHTML = `&lt;span style="color:var(--correct)"&gt;Status: Competent Passed&lt;/span&gt;`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scoreCircle.className = "score-circle fail";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>messageText.innerHTML = `&lt;span style="color:var(--incorrect)"&gt;Status: Retake Recommended&lt;/span&gt;`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('score-details').innerText = `You correctly parsed ${score} out of 40 evaluation queries (${percentage}% alignment).`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
